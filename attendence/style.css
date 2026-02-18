@@ -1,0 +1,30 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: center;
+}
+
+button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.absent {
+  background-color: red;
+  color: white;
+}
+
+.present {
+  background-color: wheat;
+  color: white;
+}
